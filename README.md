@@ -17,11 +17,11 @@
 <a href="https://github.com/2KAbhishek/homebrew-tap/pulse">
 <img alt="Last Updated" src="https://img.shields.io/github/last-commit/2kabhishek/homebrew-tap?style=flat&color=e06c75&label="> </a>
 
-<h3>Homebrew Tap for 2KAbhishek CLI Tools! 🍺🚀</h3>
+<h3>Homebrew Tap for my Tools 🍺🚀</h3>
 
 </div>
 
-Personal [Homebrew](https://brew.sh) tap for installing and updating CLI tools from [`2KAbhishek`](https://github.com/2KAbhishek) on macOS (`arm64`) and Linux (`x86_64` / `arm64`).
+Personal [Homebrew](https://brew.sh) tap for installing and updating my tools on macOS (`arm64`) and Linux (`x86_64` / `arm64`).
 
 ## 📦 Packages
 
