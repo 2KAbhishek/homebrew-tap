@@ -8,6 +8,9 @@ class Dexe < Formula
   depends_on "fzf"
 
   def install
+    inreplace "dexe.sh",
+              "    ensure_interactive_shell \"$@\"\n    if [[ \"$1\" == \"-h\" || \"$1\" == \"--help\" ]]; then\n        display_help\n        exit 0\n    fi",
+              "    if [[ \"$1\" == \"-h\" || \"$1\" == \"--help\" ]]; then\n        display_help\n        exit 0\n    fi\n    ensure_interactive_shell \"$@\""
     bin.install "dexe.sh" => "dexe"
   end
 
