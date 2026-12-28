@@ -21,7 +21,7 @@
 
 </div>
 
-Personal [Homebrew](https://brew.sh) tap for installing and updating CLI tools from [`2KAbhishek`](https://github.com/2KAbhishek) on macOS (`arm64` / `amd64`) and Linux (`x86_64` / `arm64`).
+Personal [Homebrew](https://brew.sh) tap for installing and updating CLI tools from [`2KAbhishek`](https://github.com/2KAbhishek) on macOS (`arm64`) and Linux (`x86_64` / `arm64`).
 
 ## 📦 Packages
 
@@ -62,7 +62,7 @@ brew upgrade tdo
 
 1. Add a formula file at `Formula/<tool>.rb`.
 2. Link the package and its GitHub repository in the **Packages** table above.
-3. Open a pull request — CI audits, installs, and tests every formula across macOS (`arm64` / `amd64`) and Linux (`x86_64` / `arm64`).
+3. Open a pull request — CI audits, installs, and tests every formula across macOS (`arm64`) and Linux (`x86_64` / `arm64`).
 4. Optionally add a `.github/workflows/homebrew.yml` workflow in the tool's repo (using `mislav/bump-homebrew-formula-action` + a `HOMEBREW_TAP_TOKEN` secret) to open version-bump PRs automatically on new releases.
 
 ### ✅ To-Do
