@@ -38,7 +38,7 @@ jobs:
             brew audit --strict --formula "${formula}"
             echo "::endgroup::"
             echo "::group::Install ${formula}"
-            brew install --build-from-source "${formula}"
+            brew install "${formula}"
             echo "::endgroup::"
             echo "::group::Test ${formula}"
             brew test "${formula}"

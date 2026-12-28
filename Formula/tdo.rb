@@ -14,10 +14,10 @@ class Tdo < Formula
 
   def install
     bin.install "tdo.sh" => "tdo"
+    pkgshare.install "templates"
+    cp "completions/tdo_completion.sh", pkgshare/"tdo_completion.sh"
     bash_completion.install "completions/tdo_completion.sh" => "tdo"
     fish_completion.install "completions/tdo_completion.fish" => "tdo.fish"
-    pkgshare.install "templates"
-    pkgshare.install "completions/tdo_completion.sh"
   end
 
   def caveats
