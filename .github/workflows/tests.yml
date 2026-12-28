@@ -1,0 +1,46 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os:
+          - macos-15
+          - macos-15-intel
+          - ubuntu-latest
+          - ubuntu-24.04-arm
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Homebrew
+        uses: Homebrew/actions/setup-homebrew@main
+
+      - name: Tap local checkout
+        run: |
+          TAP_DIR="$(brew --repository)/Library/Taps/2kabhishek/homebrew-tap"
+          mkdir -p "$(dirname "$TAP_DIR")"
+          ln -sfn "$PWD" "$TAP_DIR"
+
+      - name: Audit, install, and test formulas
+        run: |
+          set -euo pipefail
+          for f in Formula/*.rb; do
+            name="$(basename "$f" .rb)"
+            formula="2kabhishek/tap/${name}"
+            echo "::group::Audit ${formula}"
+            brew audit --strict --formula "${formula}"
+            echo "::endgroup::"
+            echo "::group::Install ${formula}"
+            brew install --build-from-source "${formula}"
+            echo "::endgroup::"
+            echo "::group::Test ${formula}"
+            brew test "${formula}"
+            echo "::endgroup::"
+          done
