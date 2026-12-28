@@ -1,7 +1,6 @@
 class Btok < Formula
   desc "Context-aware LOC and LLM token counter"
   homepage "https://github.com/2KAbhishek/btok"
-  version "0.1.0"
   license "GPL-3.0-or-later"
 
   on_macos do
