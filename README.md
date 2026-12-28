@@ -27,6 +27,7 @@ Personal [Homebrew](https://brew.sh) tap for installing and updating my tools on
 
 | Package | Repository | Description |
 | --- | --- | --- |
+| `btok` | [2KAbhishek/btok](https://github.com/2KAbhishek/btok) | Context-aware LOC and LLM token counter |
 | `cmtr` | [2KAbhishek/cmtr](https://github.com/2KAbhishek/cmtr) | Quickly commit individual files in git |
 | `dexe` | [2KAbhishek/dexe](https://github.com/2KAbhishek/dexe) | Fuzzy executable, alias, and function launcher |
 | `ghpm` | [2KAbhishek/ghpm](https://github.com/2KAbhishek/ghpm) | Batch GitHub repository project manager |
@@ -88,7 +89,7 @@ brew upgrade tdo
 - [x] Publish `tdo`
 - [x] Publish `dexe`, `tmux-tea`, and `ghpm`
 - [x] Publish `repowatch`, `git-sync`, `mkrepo`, `orgpy`, `cmtr`, and `gitrim`
-- [ ] Publish `btok` (once `v0.1.0` release builds succeed)
+- [x] Publish `btok`
 
 ## 🧑‍💻 Behind The Code
 
