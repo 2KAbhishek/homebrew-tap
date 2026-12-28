@@ -27,7 +27,25 @@ Personal [Homebrew](https://brew.sh) tap for installing and updating my tools on
 
 | Package | Repository | Description |
 | --- | --- | --- |
+| `cmtr` | [2KAbhishek/cmtr](https://github.com/2KAbhishek/cmtr) | Quickly commit individual files in git |
+| `dexe` | [2KAbhishek/dexe](https://github.com/2KAbhishek/dexe) | Fuzzy executable, alias, and function launcher |
+| `ghpm` | [2KAbhishek/ghpm](https://github.com/2KAbhishek/ghpm) | Batch GitHub repository project manager |
+| `git-sync` | [2KAbhishek/git-sync](https://github.com/2KAbhishek/git-sync) | Parallel git repository syncing tool |
+| `gitrim` | [2KAbhishek/gitrim](https://github.com/2KAbhishek/gitrim) | Trim accidentally committed or obsolete files from git history |
+| `mkrepo` | [2KAbhishek/mkrepo](https://github.com/2KAbhishek/mkrepo) | Create ready-to-go GitHub repositories from the CLI |
+| `orgpy` | [2KAbhishek/orgpy](https://github.com/2KAbhishek/orgpy) | Organize files into predefined category directories |
+| `repowatch` | [2KAbhishek/repowatch](https://github.com/2KAbhishek/repowatch) | Interactive multi-repository dashboard and lazygit launcher |
 | `tdo` | [2KAbhishek/tdo](https://github.com/2KAbhishek/tdo) | Fast and simple CLI note taking |
+| `tmux-tea` | [2KAbhishek/tmux-tea](https://github.com/2KAbhishek/tmux-tea) | Interactive tmux session manager (installs `tea`) |
+
+### 🔌 Distributed Elsewhere
+
+- **GitHub CLI Extensions** (install via `gh extension install`):
+  - [2KAbhishek/gh-repo-man](https://github.com/2KAbhishek/gh-repo-man) — `gh extension install 2KAbhishek/gh-repo-man`
+  - [2KAbhishek/gh-sec-man](https://github.com/2KAbhishek/gh-sec-man) — `gh extension install 2KAbhishek/gh-sec-man`
+- **Python / Ruby**:
+  - [2KAbhishek/mcp-tdo](https://github.com/2KAbhishek/mcp-tdo) — `uvx mcp-tdo` / `pipx install mcp-tdo`
+  - [2KAbhishek/exercism-fetcher](https://github.com/2KAbhishek/exercism-fetcher) — `gem install exercism-fetcher`
 
 ## ⚡ Setup
 
@@ -68,8 +86,9 @@ brew upgrade tdo
 ### ✅ To-Do
 
 - [x] Publish `tdo`
-- [ ] Add `gh-repo-man`, `gh-sec-man`, `dexe`, and `btok`
-- [ ] Add `ghpm`, `git-sync`, and `repowatch`
+- [x] Publish `dexe`, `tmux-tea`, and `ghpm`
+- [x] Publish `repowatch`, `git-sync`, `mkrepo`, `orgpy`, `cmtr`, and `gitrim`
+- [ ] Publish `btok` (once `v0.1.0` release builds succeed)
 
 ## 🧑‍💻 Behind The Code
 
