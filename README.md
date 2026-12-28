@@ -17,7 +17,7 @@
 <a href="https://github.com/2KAbhishek/homebrew-tap/pulse">
 <img alt="Last Updated" src="https://img.shields.io/github/last-commit/2kabhishek/homebrew-tap?style=flat&color=e06c75&label="> </a>
 
-<h3>Homebrew Tap for my Tools 🍺🚀</h3>
+<h3>Homebrew tap for my tools 🍺🚀</h3>
 
 </div>
 
