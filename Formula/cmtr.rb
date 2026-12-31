@@ -10,6 +10,6 @@ class Cmtr < Formula
   end
 
   test do
-    assert_match "Select changed files", shell_output("#{bin}/cmtr -h")
+    assert_match "Quickly commit files in git", shell_output("#{bin}/cmtr -h")
   end
 end

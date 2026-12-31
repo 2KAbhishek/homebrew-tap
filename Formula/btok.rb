@@ -5,19 +5,19 @@ class Btok < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/2KAbhishek/btok/releases/download/v0.2.0/btok-macos-arm64.tar.gz"
-      sha256 "f4a063a9124c62b60d45b665e6801d0f1ae2de2876379e36dcff62d7b63feb90"
+      url "https://github.com/2KAbhishek/btok/releases/download/v0.3.0/btok-macos-arm64.tar.gz"
+      sha256 "01a4a643b4eb7aa5e07afcaadd2714df9ad351fb5c954e72623843bf141aaa40"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/2KAbhishek/btok/releases/download/v0.2.0/btok-linux-arm64.tar.gz"
-      sha256 "1a4e3f9107c6d77cec298cccc3fce4ec8fab68487dd9c92aec2769f4f1b6d83e"
+      url "https://github.com/2KAbhishek/btok/releases/download/v0.3.0/btok-linux-arm64.tar.gz"
+      sha256 "86d2a25f745d4f7323721a561a58f137645fb16c37992ac503bbfeb1e6185343"
     end
     on_intel do
-      url "https://github.com/2KAbhishek/btok/releases/download/v0.2.0/btok-linux-x86_64.tar.gz"
-      sha256 "afa83a13ca2370704486f6bbca3e2861f5d2bccb9edee028c70fd2e06a22975e"
+      url "https://github.com/2KAbhishek/btok/releases/download/v0.3.0/btok-linux-x86_64.tar.gz"
+      sha256 "ba1a0cd0de03aeb401b7bd6377b93f0bae022b4c84e6552568c86b8f6fb63dab"
     end
   end
 
