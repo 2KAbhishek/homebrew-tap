@@ -10,7 +10,6 @@ class Gitrim < Formula
   end
 
   test do
-    ENV["TERM"] = "xterm"
-    assert_match "Gitrim - Trim Git Repository", pipe_output("#{bin}/gitrim", "0\n")
+    assert_match "gitrim: Trim unnecessary files from git history", shell_output("#{bin}/gitrim --help")
   end
 end
