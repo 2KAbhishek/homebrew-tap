@@ -1,8 +1,8 @@
 class TmuxTea < Formula
   desc "Interactive tmux session manager"
   homepage "https://github.com/2KAbhishek/tmux-tea"
-  url "https://github.com/2KAbhishek/tmux-tea/archive/refs/tags/1.2.tar.gz"
-  sha256 "add4a8aa1c9fc83d653a9d8b80f003b55f42c9f93073273b739a0f54c183cc07"
+  url "https://github.com/2KAbhishek/tmux-tea/archive/refs/tags/1.3.tar.gz"
+  sha256 "1d39efe475420a04a06c54cbc258c38c117f43dcf1cedcd5e02e7c1d09620ca4"
   license "GPL-3.0-or-later"
 
   depends_on "fd"
