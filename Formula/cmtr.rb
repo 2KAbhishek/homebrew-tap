@@ -1,8 +1,8 @@
 class Cmtr < Formula
   desc "Quickly commit individual files in git"
   homepage "https://github.com/2KAbhishek/cmtr"
-  url "https://github.com/2KAbhishek/cmtr/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "ad8740cb1effb51eef8146add3a6450fd58b3aee90a8fd1dc343cb9ebb432fca"
+  url "https://github.com/2KAbhishek/cmtr/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "5f4b1eff134d3f98832430997cd7ffa656a982a47873a3e916c3907553db6589"
   license "GPL-3.0-or-later"
 
   def install
