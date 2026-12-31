@@ -1,8 +1,8 @@
 class Repowatch < Formula
   desc "Interactive multi-repository dashboard and lazygit launcher"
   homepage "https://github.com/2KAbhishek/repowatch"
-  url "https://github.com/2KAbhishek/repowatch/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "ebe20222c40565723cc3b1dc80e5b4cc3fb2fee17bbfc47684d2213e90f95fd7"
+  url "https://github.com/2KAbhishek/repowatch/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "716a461dde31d5b21f24432378b36340a498c9ff8882fa0007d85689bdd36ecd"
   license "GPL-3.0-or-later"
 
   depends_on "fzf"
