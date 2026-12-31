@@ -1,8 +1,8 @@
 class Dexe < Formula
   desc "Fuzzy executable, alias, and function launcher"
   homepage "https://github.com/2KAbhishek/dexe"
-  url "https://github.com/2KAbhishek/dexe/archive/refs/tags/1.1.tar.gz"
-  sha256 "5d9402c3c5c3381340a1819e9a6cfceff332c613d0b37a59b099dd5021fe03c9"
+  url "https://github.com/2KAbhishek/dexe/archive/refs/tags/1.2.tar.gz"
+  sha256 "a41eceb51466a07491c99176f37f0cb32595e3cfde2cf329cdac87a8a960ca36"
   license "GPL-3.0-or-later"
 
   depends_on "fzf"
