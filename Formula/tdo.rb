@@ -1,8 +1,8 @@
 class Tdo < Formula
   desc "Fast and simple CLI note taking"
   homepage "https://github.com/2KAbhishek/tdo"
-  url "https://github.com/2KAbhishek/tdo/archive/refs/tags/2.2.tar.gz"
-  sha256 "bf86b9743b42e74c9418b9be43ba9644fe1f31db8b376830521cd5aa19190574"
+  url "https://github.com/2KAbhishek/tdo/archive/refs/tags/2.3.tar.gz"
+  sha256 "1d446eb594bec7a4e8c22e1bdf36f48c129f3c88156cd3be4afe85468e9a3f2b"
   license "GPL-3.0-or-later"
 
   depends_on "fzf"
